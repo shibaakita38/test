@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A high-quality, fully responsive, and accessible Single Page Application (SPA) displaying a mock portfolio.">
+  <title>Modern SPA Portfolio</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <header role="banner">
+    <nav aria-label="Main Navigation">
+      <a href="/" class="logo" aria-label="Home">Portfolio</a>
+      <button id="theme-toggle-btn" class="theme-toggle" aria-label="Switch to dark mode">🌙 Dark Mode</button>
+    </nav>
+  </header>
+
+  <main role="main">
+    <section class="hero" aria-labelledby="hero-heading">
+      <h1 id="hero-heading">Welcome to the Future of Design</h1>
+      <p>Discover a modern, accessible, and highly responsive user experience crafted with care.</p>
+      <a href="#data-container" class="cta-button" aria-label="View our latest projects">Explore Projects</a>
+    </section>
+
+    <section id="data-container" aria-label="Portfolio Projects">
+      <!-- Cards will be injected here dynamically by JavaScript -->
+    </section>
+  </main>
+</body>
+</html>
